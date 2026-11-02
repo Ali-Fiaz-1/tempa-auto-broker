@@ -1,0 +1,9 @@
+# Only needed if you upload this whole Laravel project into Hostinger's
+# public_html and cannot point the domain's document root at /public.
+# If Hostinger's hPanel lets you set the document root to /public instead,
+# delete this file and skip straight to public/.htaccess.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ /public/$1 [L]
+</IfModule>
